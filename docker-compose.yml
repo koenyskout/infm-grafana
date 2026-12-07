@@ -12,8 +12,8 @@ services:
       - DOCKER_INFLUXDB_INIT_BUCKET=timeseries
       - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=password
     volumes:
-      - influxdb_config:/etc/influxdb2"
-      - influxdb_data:/var/lib/influxdb2"
+      - influxdb_config:/etc/influxdb2
+      - influxdb_data:/var/lib/influxdb2
 
   grafana:
     image: grafana/grafana:latest
